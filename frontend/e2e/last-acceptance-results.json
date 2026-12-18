@@ -1,0 +1,242 @@
+[
+ {
+  "check": "G \u00b7 Current card opens 'Electrical current analysis', ESC closes it",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "G \u00b7 Electrical current analysis window leaves the car (screen centre) visible",
+  "pass": true,
+  "detail": "right edge 664 px"
+ },
+ {
+  "check": "G \u00b7 Voltage card opens 'Voltage analysis', ESC closes it",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "G \u00b7 Voltage analysis window leaves the car (screen centre) visible",
+  "pass": true,
+  "detail": "right edge 664 px"
+ },
+ {
+  "check": "G \u00b7 Temperature card opens 'Thermal analysis', ESC closes it",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "G \u00b7 Thermal analysis window leaves the car (screen centre) visible",
+  "pass": true,
+  "detail": "right edge 664 px"
+ },
+ {
+  "check": "G \u00b7 Vibration card opens 'Vibration analysis', ESC closes it",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "G \u00b7 Vibration analysis window leaves the car (screen centre) visible",
+  "pass": true,
+  "detail": "right edge 664 px"
+ },
+ {
+  "check": "G \u00b7 RPM card opens 'Motor speed analysis', ESC closes it",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "G \u00b7 Motor speed analysis window leaves the car (screen centre) visible",
+  "pass": true,
+  "detail": "right edge 664 px"
+ },
+ {
+  "check": "G \u00b7 Operating time card opens 'Operating history', ESC closes it",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "G \u00b7 Operating history window leaves the car (screen centre) visible",
+  "pass": true,
+  "detail": "right edge 664 px"
+ },
+ {
+  "check": "G \u00b7 still on DRIVE after inspecting all six sensors",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "A \u00b7 overheating injected at 80 %",
+  "pass": true,
+  "detail": "[{\"id\": \"F-001\", \"type\": \"overheating\", \"sev\": 0.8, \"t\": 147.0999999999992}]"
+ },
+ {
+  "check": "A \u00b7 temperature rises after injection",
+  "pass": true,
+  "detail": "50.0 \u2192 69.0 \u00b0C"
+ },
+ {
+  "check": "A \u00b7 DRIVE temperature card shows the shared reading",
+  "pass": true,
+  "detail": "card 69.4 vs shared 69.4 \u00b0C"
+ },
+ {
+  "check": "A \u00b7 thermal analysis window updates live",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "A \u00b7 MONITOR shows the overheating on the temperature tile",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "A \u00b7 INTELLIGENCE inference uses post-injection readings",
+  "pass": true,
+  "detail": "{\"t\": 274.05000000002804, \"has\": true, \"cond\": \"normal\", \"src\": \"browser\"}"
+ },
+ {
+  "check": "A \u00b7 INTELLIGENCE lists the injected fault separately from the AI result",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "A \u00b7 DIAGNOSTICS shows fault marker and recovery panel",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "A \u00b7 MAINTENANCE has an active overheating issue",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "A \u00b7 global indicator shows an active fault",
+  "pass": true,
+  "detail": "\u26a0 1 active fault\n\u00b7 1 pending"
+ },
+ {
+  "check": "A \u00b7 no instant reset after stopping",
+  "pass": true,
+  "detail": "peak 69.9, +2 s 69.5 \u00b0C"
+ },
+ {
+  "check": "A \u00b7 gradual thermal recovery from the model",
+  "pass": true,
+  "detail": "69.9 \u2192 62.2 \u00b0C; Normal cooling restored. Temperature decreasing: 69.9 \u2192 62.2 \u00b0C (settling toward \u2248 52 \u00b0C)"
+ },
+ {
+  "check": "A \u00b7 issue stays open: fault cleared, inspection pending",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "A \u00b7 issue resolved manually through the lifecycle",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "B \u00b7 vibration rises progressively",
+  "pass": true,
+  "detail": "base 0.87, +20 s 1.37, +60 s 2.38 mm/s"
+ },
+ {
+  "check": "B \u00b7 MONITOR shows the bearing fault on the vibration tile",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "B \u00b7 INTELLIGENCE received post-injection readings",
+  "pass": true,
+  "detail": "67 predictions since injection"
+ },
+ {
+  "check": "B \u00b7 MAINTENANCE records a bearing issue",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "B \u00b7 stopping injection does not imply repair (damage persists)",
+  "pass": true,
+  "detail": "Injection stopped. Bearing damage persists (57 %): inspection and repair required; vib 2.73"
+ },
+ {
+  "check": "B \u00b7 issue unresolved, inspection pending",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "B \u00b7 vibration recovers after maintenance repair",
+  "pass": true,
+  "detail": "vib 0.84 (baseline 0.87)"
+ },
+ {
+  "check": "C \u00b7 electrical losses and demand rise",
+  "pass": true,
+  "detail": "1.63 \u2192 11.17 kW"
+ },
+ {
+  "check": "C \u00b7 thermal consequence (equilibrium temperature) rises",
+  "pass": true,
+  "detail": "57.5 \u2192 228.9 \u00b0C"
+ },
+ {
+  "check": "C \u00b7 Monitor, Intelligence, Diagnostics and Maintenance all show it",
+  "pass": true,
+  "detail": "[True, True, True, True]"
+ },
+ {
+  "check": "C \u00b7 electrical recovery after stop",
+  "pass": true,
+  "detail": "11.17 \u2192 1.29 kW"
+ },
+ {
+  "check": "D \u00b7 both faults active together",
+  "pass": true,
+  "detail": "['bearing', 'overheating']"
+ },
+ {
+  "check": "D \u00b7 separate maintenance issues",
+  "pass": true,
+  "detail": "['bearing', 'thermal']"
+ },
+ {
+  "check": "D \u00b7 stopping overheating leaves bearing active",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "E \u00b7 simulation kept running and state preserved across pages",
+  "pass": true,
+  "detail": "t 489\u2192526 s, 9.07\u21929.77 km"
+ },
+ {
+  "check": "E \u00b7 notifications still visible on DRIVE",
+  "pass": true,
+  "detail": "\u26a0 1 active fault\n\u00b7 4 pending"
+ },
+ {
+  "check": "F \u00b7 active faults cleared",
+  "pass": true,
+  "detail": "{\"faults\": 0, \"log\": 0, \"open\": 0, \"kept\": 7, \"closed\": 5, \"hist\": 3, \"t\": 2.849999999999998}"
+ },
+ {
+  "check": "F \u00b7 telemetry restarted",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "F \u00b7 no stale active warnings",
+  "pass": true,
+  "detail": "System normal"
+ },
+ {
+  "check": "F \u00b7 history retained per policy (open issues closed, resolved kept)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "No runtime errors in the page",
+  "pass": true,
+  "detail": ""
+ }
+]

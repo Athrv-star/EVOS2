@@ -1,0 +1,30 @@
+{
+  "model_id": "evos-rf-2026-12-17",
+  "algorithm": "RandomForestClassifier (scikit-learn)",
+  "comparison": "DecisionTreeClassifier (scikit-learn)",
+  "classes": [
+    "normal",
+    "overheating",
+    "excessive_vibration",
+    "electrical_overload",
+    "bearing_deterioration"
+  ],
+  "features": [
+    "current",
+    "voltage",
+    "temperature",
+    "vibration",
+    "rpm",
+    "operating_time",
+    "current_rms_90s",
+    "temp_rate_30s",
+    "vib_mean_30s",
+    "vib_std_30s",
+    "rpm_mean_30s",
+    "vib_rpm_slope_60s"
+  ],
+  "trained_at": "2026-12-17T19:59:28+00:00",
+  "training_data": "Synthetic labelled data from the EVOS motor digital twin",
+  "sklearn_version": "1.9.1",
+  "python_version": "3.13.18"
+}
